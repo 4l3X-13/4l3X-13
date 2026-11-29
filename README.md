@@ -1,9 +1,15 @@
+<div align="center">
+  <img src="./assets/solar-system-orbit.svg" alt="Solar System — @4l3X-13" width="100%" />
+</div>
+
+<p align="center"><sub><i>I am the sun; my languages are the planets and my projects their moons.</i></sub></p>
+
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm 4l3X_Navarro</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>✏️ Developer in progress • Java / Web / Linux. Working on dwes right now.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
